@@ -173,7 +173,7 @@ export const ZONAL_COLLEGES: ZonalCollege[] = [
     state: "Uttar Pradesh",
     venue: "TBD", // PLACEHOLDER
     date: "2026-11-02",
-    status: "registration-open",
+    status: "completed",
     accentColor: "ACID_LIME",
     registrationUrl: "https://konfhub.com/kashi-yatra-2027-rgipt-zonals",
     description:
@@ -212,17 +212,16 @@ export const ZONAL_COLLEGES: ZonalCollege[] = [
     city: "Bhopal",
     state: "Madhya Pradesh",
     venue: "TBD",
-    // date: "2026-12-02",
-    date: "Coming Soon",
+    date: "2026-12-16",
     status: "registration-open",
     accentColor: "HOT_PINK",
     registrationUrl: "https://konfhub.com/kashi-yatra-2027-ogi-zonals",
     description:
-      "Join us at OGI Bhopal for an exciting showcase of talent across 12 events. Compete, perform, and win amazing prizes!",
+      "Join us at OGI Bhopal for an exciting showcase of talent across 13 events + a Musical Eve (DJ Night) for all participants. Compete, perform, and win amazing prizes! Winners: 1st gets 100% off main KY pass, 2nd gets 50% off. All participants get 10% off main KY pass + certificate.",
     passes: [
       {
         type: "SINGLE_EVENT",
-        price: 199,
+        price: 299,
         description: "Register for any 1 event of your choice",
         perks: ["Access to 1 event", "Participation certificate", "Chance to win prizes"],
       },
@@ -231,7 +230,7 @@ export const ZONAL_COLLEGES: ZonalCollege[] = [
         price: 499,
         description: "Register for unlimited events",
         perks: [
-          "Access to all 12 events",
+          "Access to all 13 events",
           "Participation certificate for each event",
           "Best value for multi-talented performers",
           "Chance to win prizes in multiple categories",
@@ -240,6 +239,12 @@ export const ZONAL_COLLEGES: ZonalCollege[] = [
     ],
     events: [
       { id: "ogi-solo-dance", slug: "solo-dance", name: "Solo Dance", category: "DANCE" },
+      {
+        id: "ogi-paper-costume-design",
+        slug: "paper-costume-design",
+        name: "Paper Costume Design",
+        category: "ART",
+      },
       { id: "ogi-solo-music", slug: "solo-music", name: "Solo Music", category: "MUSIC" },
       {
         id: "ogi-solo-instrumental",
@@ -263,9 +268,9 @@ export const ZONAL_COLLEGES: ZonalCollege[] = [
       { id: "ogi-nukkad-natak", slug: "nukkad-natak", name: "Nukkad Natak", category: "THEATRE" },
     ],
     prizeDistribution: {
-      first: "40% of prize pool",
-      second: "30% of prize pool",
-      participation: "Certificate for all participants",
+      first: "100% fee waiver (main KY)",
+      second: "50% fee waiver (main KY)",
+      participation: "10% off + certificate + musical eve",
     },
   },
 ];

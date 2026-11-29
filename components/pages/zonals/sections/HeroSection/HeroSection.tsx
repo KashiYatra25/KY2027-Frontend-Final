@@ -289,7 +289,7 @@ export function HeroSection() {
             {/* RGIPT Trending Quick Link */}
             <motion.div variants={riseVariants} className="mt-6">
               <MotionLink
-                href="/zonals/rgipt"
+                href="/zonals/ogi"
                 whileHover={reduce ? undefined : { scale: 1.02 }}
                 whileTap={{ scale: 0.98 }}
                 className="group inline-flex items-center gap-3 rounded-2xl border px-5 py-3"
@@ -308,7 +308,7 @@ export function HeroSection() {
                   🔥 Trending
                 </span>
                 <span className="text-sm font-bold" style={{ color: COLORS.PAPER_WHITE }}>
-                  RGIPT Zonals · 2 Nov 2026
+                  OGI Zonals · 16 Dec 2026
                 </span>
                 <span
                   className="text-xl transition-transform duration-200 group-hover:translate-x-0.5"

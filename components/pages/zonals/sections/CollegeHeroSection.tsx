@@ -105,7 +105,7 @@ export function CollegeHeroSection({ college }: Props) {
               All Participants
             </span>
             <span className="text-sm font-medium" style={{ color: COLORS.PAPER_WHITE }}>
-              Certificate
+              {college.prizeDistribution.participation}
             </span>
           </div>
         </div>

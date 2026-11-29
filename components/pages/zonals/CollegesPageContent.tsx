@@ -111,7 +111,8 @@ export function CollegesPageContent() {
         <section className="relative z-10 mx-auto max-w-6xl px-4 pb-28">
           <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
             {ZONAL_COLLEGES.map((college, index) => {
-              const isTrending = college.slug === "rgipt"; // RGIPT is the first active zonal
+              const isTrending = college.slug === "ogi"; // OGI is the active zonal
+              const isCompleted = college.status === "completed";
 
               return (
                 <motion.div
@@ -122,9 +123,12 @@ export function CollegesPageContent() {
                   transition={{ duration: 0.5, delay: (index % 3) * 0.1 }}
                   whileHover={reduce ? undefined : { y: -6 }}
                 >
-                  <Link href={`/zonals/${college.slug}`}>
+                  <Link
+                    href={isCompleted ? "#" : `/zonals/${college.slug}`}
+                    className={isCompleted ? "pointer-events-none" : ""}
+                  >
                     <article
-                      className="group relative h-full overflow-hidden rounded-3xl p-6 backdrop-blur-sm transition-shadow"
+                      className={`group relative h-full overflow-hidden rounded-3xl p-6 backdrop-blur-sm transition-shadow ${isCompleted ? "opacity-50" : ""}`}
                       style={{
                         background: `${COLORS.DEEP_INK}cc`,
                         border: isTrending
