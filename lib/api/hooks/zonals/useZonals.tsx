@@ -141,7 +141,8 @@ export function useMyZonalPasses() {
   const hasPassFor = useCallback(
     (collegeSlug: string): boolean => {
       const college = getCollegeData(collegeSlug);
-      return (college?.passes?.length ?? 0) > 0;
+      // eventLimit 0 means no valid/activated pass yet (e.g. pending payment)
+      return (college?.eventLimit ?? 0) !== 0 && (college?.passes?.length ?? 0) > 0;
     },
     [getCollegeData]
   );
