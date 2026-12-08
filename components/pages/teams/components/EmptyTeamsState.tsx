@@ -29,7 +29,7 @@ export function EmptyTeamsState({ onCreateClick, isPaidUser = false }: EmptyTeam
       <p className="mb-6 text-sm" style={{ color: TEAMS_COLORS.TEXT_SECONDARY }}>
         {isPaidUser
           ? "Create a team to participate in duo and team events together with your friends."
-          : "Purchase a pass to create teams and participate in duo and team events."}
+          : "Purchase access to create teams and participate in duo and team events."}
       </p>
 
       {isPaidUser ? (
@@ -54,7 +54,7 @@ export function EmptyTeamsState({ onCreateClick, isPaidUser = false }: EmptyTeam
           }}
         >
           <ShoppingCart className="h-4 w-4" />
-          Buy Pass to Create Teams
+          Get Access to Create Teams
         </Link>
       )}
     </div>

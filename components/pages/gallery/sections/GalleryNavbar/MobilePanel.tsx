@@ -189,7 +189,7 @@ export function MobilePanel({
                 style={{ color: COLORS.PAPER }}
               >
                 <Ticket className="h-4 w-4" style={{ color: COLORS.MARIGOLD }} />
-                <span className="text-sm font-semibold tracking-wider uppercase">Buy Passes</span>
+                <span className="text-sm font-semibold tracking-wider uppercase">Get Access</span>
               </Link>
               <Link
                 href="/contact"

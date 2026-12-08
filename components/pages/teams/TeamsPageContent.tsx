@@ -78,7 +78,7 @@ export function TeamsPageContent() {
                 }}
               >
                 <ShoppingCart className="h-4 w-4" />
-                Buy Pass to Create Teams
+                Get Access to Create Teams
               </Link>
             )}
           </div>

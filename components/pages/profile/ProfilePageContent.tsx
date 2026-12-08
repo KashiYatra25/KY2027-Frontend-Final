@@ -137,7 +137,7 @@ export function ProfilePageContent({ user }: ProfilePageContentProps) {
                 <MyRegistrationsSection />
               </div>
 
-              {/* Zonal Passes Section - Only shows if user has passes */}
+              {/* Zonal Access Section - Only shows if user has passes */}
               <ZonalPassesSection />
 
               {/* Footer Section - Sign Out & Decorative */}

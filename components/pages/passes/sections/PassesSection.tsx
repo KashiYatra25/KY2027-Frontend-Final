@@ -211,7 +211,7 @@ export function PassesSection() {
         style={{ background: GRADIENT_BORDER_ORNATE }}
       />
 
-      {/* Pass Details Modal */}
+      {/* Access Details Modal */}
       <PassDetailsModal pass={selectedPass} isOpen={isModalOpen} onClose={handleCloseModal} />
     </section>
   );

@@ -14,7 +14,7 @@ export function PaymentSuccessToast() {
       </div>
       <div>
         <p className="font-semibold text-emerald-100">Payment Successful!</p>
-        <p className="text-sm text-emerald-300/70">Your passes are ready</p>
+        <p className="text-sm text-emerald-300/70">Your accesses are ready</p>
       </div>
     </div>
   );

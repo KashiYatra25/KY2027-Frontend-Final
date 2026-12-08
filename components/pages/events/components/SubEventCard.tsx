@@ -480,7 +480,7 @@ export const SubEventCard = memo(function SubEventCard({
                     Coming Soon
                   </>
                 ) : !canRegister ? (
-                  "Buy Pass to Register"
+                  "Get Access to Register"
                 ) : (
                   <>
                     Register Now

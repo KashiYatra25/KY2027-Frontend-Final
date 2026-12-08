@@ -102,7 +102,7 @@ export function PassSelection({ college }: Props) {
           </p>
         </motion.div>
 
-        {/* Your Pass Status - shows current pass for this college */}
+        {/* Your Access Status - shows current pass for this college */}
         <YourPassStatus college={activeCollege} className="mb-6" />
 
         {/* User Info Box - shows KY ID and email for KonfHub */}

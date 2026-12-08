@@ -31,7 +31,7 @@ export function PaymentRequiredBanner({}: { color: string }) {
           </div>
           <div>
             <p className="font-semibold text-red-300">Pass Required</p>
-            <p className="text-sm text-red-200/70">Purchase a pass to register for events</p>
+            <p className="text-sm text-red-200/70">Purchase access to register for events</p>
           </div>
         </div>
         <Link
@@ -39,7 +39,7 @@ export function PaymentRequiredBanner({}: { color: string }) {
           className="group flex items-center gap-2 rounded-xl bg-red-500 px-6 py-3 font-semibold text-white transition-all hover:bg-red-600 hover:shadow-lg"
           style={{ boxShadow: "0 0 20px rgba(239, 68, 68, 0.4)" }}
         >
-          Buy Pass
+          Get Access
           <ArrowRight className="h-4 w-4 transition-transform group-hover:translate-x-1" />
         </Link>
       </div>

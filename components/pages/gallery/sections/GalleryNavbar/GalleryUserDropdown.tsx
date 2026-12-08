@@ -142,7 +142,7 @@ export function GalleryUserDropdown({
             style={{ color: COLORS.PAPER }}
           >
             <Ticket className="h-4 w-4" style={{ color: COLORS.MARIGOLD }} />
-            <span>Buy Passes</span>
+            <span>Get Access</span>
           </Link>
         </DropdownMenuItem>
 

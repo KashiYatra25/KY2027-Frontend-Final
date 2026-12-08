@@ -6,7 +6,7 @@ export const primaryLinks = [
   { label: "ZONALS", href: "/zonals" },
   { label: "SCHEDULE", href: "/schedule" },
   { label: "SPONSORS", href: "/sponsors" },
-  { label: "PASSES", href: "/passes" },
+  { label: "ACCESS", href: "/passes" },
   { label: "CA", href: "/campus-ambassador" },
   { label: "GALLERY", href: "/gallery" },
 ];

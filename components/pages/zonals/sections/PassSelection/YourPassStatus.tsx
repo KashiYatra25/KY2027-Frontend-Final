@@ -8,7 +8,7 @@ import type { ZonalCollege } from "@/components/pages/zonals/config/zonals.confi
 
 // ═══════════════════════════════════════════════════════════════════
 // YOUR PASS STATUS
-// Shows user's current zonal pass status for this college
+// Shows user's current zonal access status for this college
 // ═══════════════════════════════════════════════════════════════════
 
 interface Props {
@@ -60,7 +60,7 @@ export function YourPassStatus({ college, className = "" }: Props) {
           </div>
           <div className="flex-1">
             <p className="text-sm font-medium text-gray-400">No Pass Yet</p>
-            <p className="text-xs text-gray-500">Get your pass below to register for events!</p>
+            <p className="text-xs text-gray-500">Get your access below to register for events!</p>
           </div>
         </div>
       </div>
@@ -73,7 +73,7 @@ export function YourPassStatus({ college, className = "" }: Props) {
   const eventLimit = collegeData.eventLimit;
 
   if (hasMultiPass) {
-    // Multi Event Pass
+    // Multi Event Access
     return (
       <div className={`mx-auto max-w-2xl ${className}`}>
         <div
@@ -91,7 +91,7 @@ export function YourPassStatus({ college, className = "" }: Props) {
           </div>
           <div className="flex-1">
             <div className="flex items-center gap-2">
-              <p className="font-semibold text-purple-300">Multi Event Pass</p>
+              <p className="font-semibold text-purple-300">Multi Event Access</p>
               <CheckCircle className="h-4 w-4 text-green-400" />
             </div>
             <p className="text-sm text-gray-400">
@@ -108,7 +108,7 @@ export function YourPassStatus({ college, className = "" }: Props) {
     );
   }
 
-  // Single Event Pass
+  // Single Event Access
   const eventsRemaining = Math.max(0, eventLimit - registeredCount);
   const isUsed = eventsRemaining === 0;
 
@@ -139,7 +139,7 @@ export function YourPassStatus({ college, className = "" }: Props) {
         <div className="flex-1">
           <div className="flex items-center gap-2">
             <p className={`font-semibold ${isUsed ? "text-red-300" : "text-lime-300"}`}>
-              Single Event Pass
+              Single Event Access
             </p>
             {!isUsed && <CheckCircle className="h-4 w-4 text-green-400" />}
           </div>

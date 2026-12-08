@@ -94,8 +94,8 @@ export function PaymentSuccessToast({ onClose }: PaymentSuccessToastProps) {
             transition={{ delay: 0.4 }}
             className="text-sm text-emerald-200/70"
           >
-            Your passes have been confirmed. Get ready for an unforgettable experience at Kashiyatra
-            2027!
+            Your accesses have been confirmed. Get ready for an unforgettable experience at
+            Kashiyatra 2027!
           </motion.p>
         </div>
 

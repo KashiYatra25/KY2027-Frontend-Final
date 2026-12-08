@@ -2,7 +2,7 @@
 
 // ═══════════════════════════════════════════════════════════════════
 // ZONAL PASSES SECTION
-// Shows user's zonal passes and registered events in profile page
+// Shows user's zonal accesses and registered events in profile page
 // ═══════════════════════════════════════════════════════════════════
 
 import Link from "next/link";
@@ -36,7 +36,7 @@ export function ZonalPassesSection() {
         </div>
         <div>
           <h2 className="text-lg font-bold" style={{ color: COLORS.CREAM }}>
-            Zonal Passes
+            Zonal Access
           </h2>
           <p className="text-xs" style={{ color: `${COLORS.CREAM}77` }}>
             Your regional event passes
@@ -75,7 +75,7 @@ export function ZonalPassesSection() {
               </span>
             </div>
 
-            {/* Pass Details */}
+            {/* Access Details */}
             <div className="mt-3 space-y-2">
               {college.passes.map((pass, idx) => (
                 <div
@@ -84,7 +84,7 @@ export function ZonalPassesSection() {
                   style={{ background: `${COLORS.CREAM}08` }}
                 >
                   <span style={{ color: `${COLORS.CREAM}cc` }}>
-                    {pass.passType === "MULTI_EVENT" ? "Multi Event Pass" : "Single Event Pass"}
+                    {pass.passType === "MULTI_EVENT" ? "Multi Event Access" : "Single Event Access"}
                   </span>
                   <span style={{ color: `${COLORS.CREAM}77` }}>₹{pass.amount}</span>
                 </div>

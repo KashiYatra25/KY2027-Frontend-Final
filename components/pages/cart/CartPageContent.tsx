@@ -167,7 +167,7 @@ export function CartPageContent() {
                   textShadow: `0 0 40px ${COLORS.GOLD}50, 0 2px 10px rgba(0,0,0,0.5)`,
                 }}
               >
-                Buy Passes
+                Get Access
               </h1>
             </div>
 

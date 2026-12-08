@@ -119,7 +119,7 @@ export function UserInfoBox({ className = "" }: UserInfoBoxProps) {
         />
         <p className="text-xs" style={{ color: `${COLORS.PAPER_WHITE}cc` }}>
           Use the <strong>same email</strong> or enter your <strong>KY ID</strong> when purchasing
-          on KonfHub to link your pass.
+          on KonfHub to link your access.
         </p>
       </div>
 

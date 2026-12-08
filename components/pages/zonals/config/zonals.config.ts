@@ -85,7 +85,7 @@ export const ZONALS_STEPS: { id: string; title: string; description: string }[] 
   {
     id: "register",
     title: "Register",
-    description: "Sign up and get your pass for the zonal round at your nearest partner college.",
+    description: "Sign up and get your access for the zonal round at your nearest partner college.",
   },
   {
     id: "compete",

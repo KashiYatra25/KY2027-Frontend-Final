@@ -283,7 +283,7 @@ export function PaymentReturnContent() {
           ) : status === "success" ? (
             <>
               <Sparkles className="mr-2 inline h-4 w-4 text-amber-400" />
-              Your passes have been added to your account
+              Your accesses have been added to your account
               <br />
               <span className="text-sm text-gray-500">Redirecting to your purchases...</span>
             </>

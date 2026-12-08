@@ -130,7 +130,7 @@ export function UserInfoSection({ userData, user, progress, isApprovedCa }: User
 
       {/* Action Buttons */}
       <div className="flex items-center justify-center gap-3 lg:justify-start">
-        {/* Buy Passes Button */}
+        {/* Get Access Button */}
         <Link href="/cart">
           <button
             className="group relative flex items-center gap-2 overflow-hidden rounded-xl px-4 py-2.5 text-sm font-semibold tracking-wide transition-all duration-300 hover:scale-105"
@@ -142,7 +142,7 @@ export function UserInfoSection({ userData, user, progress, isApprovedCa }: User
             }}
           >
             <Ticket className="h-4 w-4" />
-            <span>Buy Passes</span>
+            <span>Get Access</span>
             <ArrowRight className="h-3.5 w-3.5 transition-transform group-hover:translate-x-0.5" />
           </button>
         </Link>

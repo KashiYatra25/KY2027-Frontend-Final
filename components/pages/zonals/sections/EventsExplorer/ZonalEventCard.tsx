@@ -111,7 +111,7 @@ export function ZonalEventCard({ event, collegeSlug }: Props) {
             boxShadow: `0 6px 18px ${COLORS.SIGNAL_ORANGE}40`,
           }}
         >
-          Get Pass First
+          Get Access First
         </button>
       );
     }

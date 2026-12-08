@@ -140,7 +140,7 @@ export function UserAvatarDropdown({ user }: UserAvatarDropdownProps) {
           </Link>
         </DropdownMenuItem>
 
-        {/* Buy Passes Link */}
+        {/* Get Access Link */}
         <DropdownMenuItem
           asChild
           className="mx-1 rounded-md"
@@ -154,7 +154,7 @@ export function UserAvatarDropdown({ user }: UserAvatarDropdownProps) {
             style={{ color: styles.itemColor }}
           >
             <Ticket className="h-4 w-4" style={{ color: styles.iconColor }} />
-            <span>Buy Passes</span>
+            <span>Get Access</span>
           </Link>
         </DropdownMenuItem>
 

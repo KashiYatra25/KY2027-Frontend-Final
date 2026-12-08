@@ -5,7 +5,7 @@ import { authOptions } from "@/lib/api/auth";
 import { CartPageContent } from "@/components/pages/cart/CartPageContent";
 
 export const metadata: Metadata = {
-  title: "Buy Passes | Kashi Yatra 2027",
+  title: "Get Access | Kashi Yatra 2027",
   description:
     "Purchase your festival passes for Kashi Yatra 2027 through our official ticketing partner KonfHub.",
 };

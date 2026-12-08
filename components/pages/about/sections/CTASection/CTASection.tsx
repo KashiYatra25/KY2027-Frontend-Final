@@ -144,7 +144,7 @@ export const CTASection = memo(function CTASection() {
               }}
             >
               <TicketIcon className="h-4 w-4" />
-              <span>Get Passes</span>
+              <span>Get Access</span>
             </Link>
           </div>
         ) : (
@@ -195,7 +195,7 @@ export const CTASection = memo(function CTASection() {
                 }}
               >
                 <TicketIcon />
-                <span>Get Passes</span>
+                <span>Get Access</span>
                 <TicketIcon />
               </div>
             </Link>

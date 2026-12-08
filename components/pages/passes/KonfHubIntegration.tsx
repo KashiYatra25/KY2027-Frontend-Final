@@ -67,7 +67,7 @@ export function KonfHubIntegration({
             <p className="mt-1 text-sm text-amber-200/80">
               When registering on KonfHub, use the <strong>same email</strong> you registered with
               here, or enter your <strong>Kashiyatra User ID</strong> in the custom field. This
-              ensures your pass is linked to your account.
+              ensures your access is linked to your account.
             </p>
           </div>
         </div>
