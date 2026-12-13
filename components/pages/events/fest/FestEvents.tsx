@@ -286,6 +286,11 @@ export default function FestEvents() {
           <p className="f">
             <b>Venue:</b> <span>{x.v || T.v || DEF.v}</span>
           </p>
+          {x.sz && (
+            <p className="f">
+              <b>Team Size:</b> <span>{x.sz}</span>
+            </p>
+          )}
           <p className="f">
             <b>Description:</b> <span>{`${x.k}. ${x.d}`}</span>
           </p>
