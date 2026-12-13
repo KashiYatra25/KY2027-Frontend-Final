@@ -93,7 +93,7 @@ export function CreateTeamModal({ isOpen, onClose, onSuccess }: CreateTeamModalP
 
   const onSubmit = useCallback(
     (data: CreateTeamFormData) => {
-      if (selectedMembers.length === 0) return; // Need at least 1 other member
+      // A solo team (just you) is allowed: some events accept 1-N members.
       // Only send other members - backend adds creator automatically
       const memberIds = selectedMembers.map((m) => m.id);
       createTeam(data.teamName.trim(), memberIds);
@@ -337,7 +337,7 @@ export function CreateTeamModal({ isOpen, onClose, onSuccess }: CreateTeamModalP
           </button>
           <button
             onClick={handleSubmit(onSubmit)}
-            disabled={selectedMembers.length === 0 || isSubmitting || isCreating}
+            disabled={isSubmitting || isCreating}
             className="flex items-center gap-2 rounded-lg px-4 py-2 text-sm font-medium transition-all hover:scale-[1.02] disabled:cursor-not-allowed disabled:opacity-50"
             style={{
               background: `linear-gradient(135deg, ${TEAMS_COLORS.GOLD} 0%, ${TEAMS_COLORS.GOLD_LIGHT} 100%)`,

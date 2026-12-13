@@ -1,8 +1,10 @@
 "use client";
 
 import { memo } from "react";
-import { toast } from "sonner";
 import { COLORS, JAZZ_COLORS } from "@/components/pages/events/constants/palette";
+
+/** Events rulebook PDF, served from /public. */
+const RULEBOOK_URL = "/events/rulebook/Kashiyatra-2027-Rulebook.pdf";
 
 // ═══════════════════════════════════════════════════════════════════
 // PAGE TITLE COMPONENT
@@ -59,11 +61,11 @@ export const PageTitle = memo(function PageTitle() {
 
       {/* Download Rulebook Button */}
       <div className="mt-8">
-        <button
-          onClick={(e) => {
-            e.preventDefault();
-            toast.info("PDF will be available soon!");
-          }}
+        <a
+          href={RULEBOOK_URL}
+          target="_blank"
+          rel="noopener noreferrer"
+          download="Kashiyatra-2027-Rulebook.pdf"
           className="inline-flex items-center gap-2 rounded-full px-6 py-3 text-sm font-semibold transition-all duration-300 hover:scale-105"
           style={{
             background: `linear-gradient(135deg, ${JAZZ_COLORS.HOT_PINK}80 0%, ${JAZZ_COLORS.ROYAL_PURPLE}80 100%)`,
@@ -81,7 +83,7 @@ export const PageTitle = memo(function PageTitle() {
             />
           </svg>
           Download Rulebook
-        </button>
+        </a>
       </div>
     </div>
   );
