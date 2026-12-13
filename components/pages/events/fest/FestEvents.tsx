@@ -295,6 +295,15 @@ export default function FestEvents() {
           <Link className="reg" href={`/events/${T.slug}`}>
             VIEW ALL EVENTS
           </Link>
+          <a
+            className="reg reg-alt"
+            href="/events/rulebook/Kashiyatra-2027-Rulebook.pdf"
+            target="_blank"
+            rel="noopener noreferrer"
+            download="Kashiyatra-2027-Rulebook.pdf"
+          >
+            DOWNLOAD RULEBOOK
+          </a>
         </section>
       </div>
       <Sparkles

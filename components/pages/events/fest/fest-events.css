@@ -842,6 +842,15 @@
     transform: scale(1.06);
     outline: none;
   }
+  /* Secondary action (Download Rulebook): outlined, sits under the main button */
+  .reg.reg-alt {
+    margin-top: 12px;
+    padding: 9px 36px;
+    background: transparent;
+    color: var(--b);
+    font-size: 0.95rem;
+    box-shadow: none;
+  }
   #fx {
     position: fixed;
     inset: 0;
