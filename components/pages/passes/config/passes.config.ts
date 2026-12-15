@@ -17,7 +17,7 @@ import { IMAGES } from "@/lib/images";
 export const PASSES: PassConfig[] = [
   {
     id: "yatri",
-    name: "Kashiyatra'26 Without Accommodation and Food",
+    name: "Kashiyatra'27 Without Accommodation and Food",
     price: 2399,
     image: IMAGES.passes.yatri,
     tagline: "Begin Your Journey",
@@ -51,7 +51,7 @@ export const PASSES: PassConfig[] = [
   },
   {
     id: "darbar",
-    name: "Kashiyatra'26 Without Food",
+    name: "Kashiyatra'27 Without Food",
     price: 2699,
     image: IMAGES.passes.darbar,
     tagline: "The Royal Experience",
@@ -91,7 +91,7 @@ export const PASSES: PassConfig[] = [
   },
   {
     id: "swarnim",
-    name: "Kashiyatra'26 Includes Acc. & Food",
+    name: "Kashiyatra'27 Includes Acc. & Food",
     price: 2999,
     image: IMAGES.passes.swarnim,
     tagline: "The Divine Experience",
